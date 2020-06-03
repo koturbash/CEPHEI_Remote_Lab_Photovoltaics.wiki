@@ -1,0 +1,133 @@
+Welcome to the CEPHEI_Remote_Lab_Photovoltaics wiki!
+
+This project is a part of CEPHEI ... (TODO - дополнить)
+
+= Remote labs =
+== PV current-voltage measurements and efficiency computation == 
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+== Expoitation conditions and their measurements influence == 
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+== Parallel PVs and blocking diodes ==
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+== Series PVs and bipass diodes ==
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+== Autonomous PV-system research ==
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+== Shadow current research ==
+# Description 
+# Interface screenshots 
+# UML 
+# Links to dig deeper
+= Technical components =
+== 3D-models ==
+[//a360.co/39Y4f75 General 3D-model file]
+== IO channels table ==
+{| class="wikitable"
+|+IO channels
+|-
+!Name
+!Type
+!DI/DO
+!pcs
+!Total DI/DO
+|-
+|colspan="11"|Servomotors
+|-
+|Light filters, temp sensor, PV control
+|PWM
+|1
+|4
+|4
+|-
+|colspan="11"|Relays|
+|-
+|Heater, cooler, lamp SSRs
+|PWM
+|1
+|3
+|3
+|-
+|Heater, cooler, lamp SSRs
+|PWM
+|1
+|3
+|3
+|-
+|Load control
+|DO
+|16
+|1
+|16
+|-
+|PV connection control
+|DO
+|21
+|0
+|21
+|-
+|Voltage measurement
+|DO
+|3
+|1
+|3
+|-
+|Current measurement
+|DO
+|1
+|1
+|1
+|-
+|colspan="11"|Sensors|
+|-
+|Light sensor
+|I2C
+|2
+|1
+|2
+|-
+|Temp sensor
+|1-Wire
+|1
+|1
+|1
+|}
+== Sensors ==
+=== Light sensors ===
+==== BH1750 ====
+# Characteristics
+# Photo
+# AliExpress link
+=== Temperature sensors ===
+==== DS18b20====
+# Characteristics
+# Photo
+# AliExpress link
+== Motors ==
+== PV panels ==
+== Heater, cooler, lamp ==
+== Arduino ==
+= Schemes =
+== Functional scheme ==
+== Connection schemes ==
+=== Load ===
+=== PV panels ===
+=== Voltage-Current measurement ===
+== PCBs ==
+=== Diodes ===
+=== Load ===
+=== Voltage-Current measurement ===
